@@ -1,0 +1,92 @@
+/* Reset ringan */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body,#root { height: 100%; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #1f2937; /* slate-800 */
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Layout */
+.header {
+  background: #fafafa;
+  border-bottom: 1px solid #eef2f7;
+}
+.nav {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.nav a {
+  color: #4f46e5; /* indigo-ish link */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+.nav a:hover { background: rgba(79,70,229,0.06); }
+
+.container {
+  max-width: 1024px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Heading styles */
+.page-title {
+  font-size: clamp(28px, 4vw, 48px);
+  color: #0f172a; /* darker */
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.lead {
+  color: #334155;
+  margin-bottom: 22px;
+}
+
+/* Section */
+.section-title {
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 10px;
+  color: #0f172a;
+  font-size: 18px;
+}
+
+/* Lists */
+ul.hero-list {
+  margin-left: 1.1rem;
+  margin-top: 8px;
+  color: #0f172a;
+}
+
+/* Form */
+.form {
+  max-width: 420px;
+  background: #fff;
+  border: 1px solid #e6eef6;
+  padding: 18px;
+  border-radius: 8px;
+}
+.form label { display:block; margin-top:10px; font-size:14px; color:#334155; }
+.form input {
+  width:100%; padding:10px; border:1px solid #d1dbe8; border-radius:6px; margin-top:6px;
+}
+
+/* Footer small */
+.footer {
+  max-width:1024px; margin:48px auto; padding: 0 20px; color:#64748b; font-size:13px;
+}
+
+/* Responsive adjustments */
+@media (max-width:640px){
+  .nav { padding: 12px; gap: 12px; }
+  .container { margin: 24px auto; }
+}
+  
